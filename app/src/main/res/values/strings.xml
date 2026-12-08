@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Trace</string>
+    <string name="notif_channel">Dictation</string>
+    <string name="notif_ready">Dictation ready · on-device</string>
+    <string name="notif_listening">Listening…</string>
+    <string name="a11y_summary">Shows the dictation bubble when you tap a text field and types what you say.</string>
+    <string name="a11y_description">Trace uses accessibility to (1) notice when a text field is focused so it can show the dictation bubble, and (2) insert your dictated words into that field. It never reads password fields. Everything runs on this phone: Trace has no internet access, and it keeps no record of the screens it sees.</string>
+    <string name="ime_name">Trace voice keyboard</string>
+</resources>

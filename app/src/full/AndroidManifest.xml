@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- FULL build only: network access exists solely for downloading vetted model
+         files from Hugging Face. Only app.trace.models.download may use it (build
+         check verifyNetworkIsolation*); downloads also need the in-app switch,
+         which is off by default and switches itself off afterwards. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+
+    <application android:networkSecurityConfig="@xml/network_security_config">
+        <service
+            android:name="app.trace.models.download.DownloadService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+    </application>
+</manifest>

@@ -1,0 +1,240 @@
+# Brand	Android packages (comma-separated)	Simple Icons title, or #HEX for brands not in Simple Icons	flags (pin = fixed colour, mono = contrast instead of match)
+# Messaging
+WhatsApp	com.whatsapp,com.whatsapp.w4b	WhatsApp
+Telegram	org.telegram.messenger,org.telegram.messenger.web,org.thunderdog.challegram	Telegram
+Signal	org.thoughtcrime.securesms	Signal
+Messenger	com.facebook.orca,com.facebook.mlite	Messenger
+WeChat	com.tencent.mm	WeChat
+LINE	jp.naver.line.android	LINE
+KakaoTalk	com.kakao.talk	KakaoTalk
+Viber	com.viber.voip	Viber
+Snapchat	com.snapchat.android	Snapchat
+Discord	com.discord	Discord	pin
+Slack	com.Slack	#4A154B	pin
+Microsoft Teams	com.microsoft.teams	#6264A7
+Zalo	com.zing.zalo	Zalo
+Threema	ch.threema.app	Threema
+Element	im.vector.app	Element
+Skype	com.skype.raider	#0078D4
+Google Messages	com.google.android.apps.messaging	#1A73E8	pin
+Samsung Messages	com.samsung.android.messaging	Samsung
+Google Chat	com.google.android.apps.dynamite	#34A853	pin
+Google Meet	com.google.android.apps.meetings,com.google.android.apps.tachyon	#00897B	pin
+Zoom	us.zoom.videomeetings	Zoom
+Webex	com.cisco.webex.meetings	Webex
+Mattermost	com.mattermost.rn	Mattermost
+Rocket.Chat	chat.rocket.android	Rocket.Chat
+Wire	com.wire	Wire
+Session	network.loki.messenger	#00F782
+QQ	com.tencent.mobileqq	QQ
+DingTalk	com.alibaba.android.rimet	#0089FF
+Feishu / Lark	com.ss.android.lark,com.larksuite.suite	#3370FF
+GroupMe	com.groupme.android	#00AFF0
+Kik	kik.android	Kik
+Beeper	com.beeper.android	#5B50F7
+# Social
+Instagram	com.instagram.android,com.instagram.lite	Instagram
+Facebook	com.facebook.katana,com.facebook.lite	Facebook
+Threads	com.instagram.barcelona	Threads	mono
+X	com.twitter.android	X	mono
+Reddit	com.reddit.frontpage	Reddit
+LinkedIn	com.linkedin.android	#0A66C2	pin
+TikTok	com.zhiliaoapp.musically,com.ss.android.ugc.trill	TikTok	mono
+Pinterest	com.pinterest	Pinterest
+Tumblr	com.tumblr	Tumblr
+Bluesky	xyz.blueskyweb.app	Bluesky
+Mastodon	org.joinmastodon.android	Mastodon
+Tusky	com.keylesspalace.tusky	#2B90D9
+Quora	com.quora.android	Quora
+VK	com.vkontakte.android	VK
+Weibo	com.sina.weibo	Sina Weibo
+Xiaohongshu	com.xingin.xhs	Xiaohongshu
+Douyin	com.ss.android.ugc.aweme	TikTok	mono
+Bilibili	tv.danmaku.bili	bilibili
+Lemon8	com.bd.nproject	#FFE100
+BeReal	com.bereal.ft	#000000	mono
+Nextdoor	com.nextdoor	Nextdoor
+Medium	com.medium.reader	Medium	mono
+Substack	com.substack.app	Substack
+Goodreads	com.goodreads	Goodreads
+Letterboxd	com.letterboxd.letterboxd	Letterboxd
+Strava	com.strava	Strava
+Steam	com.valvesoftware.android.steam.community	Steam
+# HoYoLAB (com.mihoyo.hoyolab): not in Simple Icons; its own icon colour is used (more accurate than the miHoYo corporate blue).
+Lemmy	com.jerboa	Lemmy
+# AI assistants
+Claude	com.anthropic.claude	Claude
+ChatGPT	com.openai.chatgpt	#000000	mono
+Gemini	com.google.android.apps.bard	#8E75B2	pin
+Perplexity	ai.perplexity.app.android	Perplexity
+Microsoft Copilot	com.microsoft.copilot	#0078D4
+Meta AI	com.facebook.stella	Meta
+DeepSeek	com.deepseek.chat	#4D6BFE
+Grok	ai.x.grok	#000000	mono
+Mistral Le Chat	ai.mistral.chat	Mistral AI
+Poe	com.poe.android	Poe
+Character.AI	ai.character.app	#000000	mono
+Pi	ai.inflection.pi	#000000	mono
+Doubao	com.larus.nova	#1E37FC
+Kimi	com.moonshot.kimichat	#000000	mono
+Qwen	ai.qwenlm.chat.android	Qwen
+# Email
+Gmail	com.google.android.gm	#EA4335	pin
+Outlook	com.microsoft.office.outlook	#0078D4
+Proton Mail	ch.protonmail.android	Proton Mail
+Yahoo Mail	com.yahoo.mobile.client.android.mail	#6001D2
+Samsung Email	com.samsung.android.email.provider	Samsung
+Spark	com.readdle.spark	#1C7CF4
+Thunderbird	net.thunderbird.android,com.fsck.k9	Thunderbird
+Tuta	de.tutao.tutanota	Tuta
+Fastmail	com.fastmail.app	#0067B9
+Edison Mail	com.easilydo.mail	#1D8BF1
+GMX	de.gmx.mobile.android.mail	GMX
+Zoho Mail	com.zoho.mail	Zoho
+# Google
+Google	com.google.android.googlequicksearchbox	#4285F4	pin
+Chrome	com.android.chrome,com.chrome.beta,com.chrome.dev	#4285F4	pin
+Google Docs	com.google.android.apps.docs.editors.docs	#4285F4	pin
+Google Sheets	com.google.android.apps.docs.editors.sheets	#34A853	pin
+Google Slides	com.google.android.apps.docs.editors.slides	#FBBC04	pin
+Google Keep	com.google.android.keep	#FFBB00	pin
+Google Drive	com.google.android.apps.docs	#4285F4	pin
+Google Maps	com.google.android.apps.maps	#4285F4	pin
+Google Photos	com.google.android.apps.photos	#4285F4	pin
+Google Translate	com.google.android.apps.translate	#4285F4	pin
+Google Lens	com.google.ar.lens	#4285F4	pin
+Google Forms	com.google.android.apps.forms	#7248B9	pin
+Google Classroom	com.google.android.apps.classroom	#0F9D58	pin
+Google Calendar	com.google.android.calendar	#4285F4	pin
+Google Tasks	com.google.android.apps.tasks	#4285F4	pin
+Google Play Store	com.android.vending	#4285F4	pin
+YouTube	com.google.android.youtube	#FF0000	pin
+YouTube Music	com.google.android.apps.youtube.music	#FF0000	pin
+YouTube Studio	com.google.android.apps.youtube.creator	#FF0000	pin
+YouTube Kids	com.google.android.apps.youtube.kids	#FF0000	pin
+Google Home	com.google.android.apps.chromecast.app	#4285F4	pin
+Google Contacts	com.google.android.contacts	#4285F4	pin
+Google Phone	com.google.android.dialer	#4285F4	pin
+Google Wallet	com.google.android.apps.walletnfcrel	#4285F4	pin
+Google News	com.google.android.apps.magazines	#4285F4	pin
+Google Fit	com.google.android.apps.fitness	#4285F4	pin
+Google Voice	com.google.android.apps.googlevoice	#4285F4	pin
+NotebookLM	com.google.android.apps.labs.language.tailwind	#000000	mono
+# Microsoft
+Word	com.microsoft.office.word	#2B579A
+Excel	com.microsoft.office.excel	#217346
+PowerPoint	com.microsoft.office.powerpoint	#B7472A
+OneNote	com.microsoft.office.onenote	#7719AA
+Microsoft 365	com.microsoft.office.officehubrow	#D83B01
+OneDrive	com.microsoft.skydrive	#0078D4
+Microsoft To Do	com.microsoft.todos	#2564CF
+Microsoft Edge	com.microsoft.emmx	#0078D7
+Bing	com.microsoft.bing	#258FFA
+SwiftKey	com.touchtype.swiftkey	#0078D4
+# Browsers
+Firefox	org.mozilla.firefox,org.mozilla.firefox_beta,org.mozilla.fenix	Firefox Browser
+Firefox Focus	org.mozilla.focus	Firefox Browser
+Brave	com.brave.browser	Brave
+Opera	com.opera.browser,com.opera.gx	Opera
+Opera Mini	com.opera.mini.native	Opera
+Samsung Internet	com.sec.android.app.sbrowser	Samsung
+DuckDuckGo	com.duckduckgo.mobile.android	DuckDuckGo
+Vivaldi	com.vivaldi.browser	Vivaldi
+Tor Browser	org.torproject.torbrowser	Tor Browser
+Kiwi Browser	com.kiwibrowser.browser	#2D8CFF
+Arc Search	company.thebrowser.arc	#FF5060
+Ecosia	com.ecosia.android	Ecosia
+Yandex Browser	com.yandex.browser	Yandex Cloud
+UC Browser	com.UCMobile.intl	#FF6A00
+# Notes and writing
+Notion	notion.id	Notion	mono
+Obsidian	md.obsidian	Obsidian
+Evernote	com.evernote	Evernote
+Simplenote	com.automattic.simplenote	Simplenote
+Joplin	net.cozic.joplin	Joplin
+Standard Notes	com.standardnotes	#086DD6
+Bear	net.shinyfrog.bear	#DD4C4F
+Todoist	com.todoist	Todoist
+TickTick	com.ticktick.task	TickTick
+Trello	com.trello	Trello
+Asana	com.asana.app	Asana
+Jira	com.atlassian.android.jira.core	Jira
+Confluence	com.atlassian.android.confluence.core	Confluence
+ClickUp	co.mona.android	ClickUp
+Linear	com.linear	Linear
+Monday	com.monday.monday	#FF3D57
+Craft	com.lukilabs.lukiapp	#000000	mono
+Grammarly Keyboard	com.grammarly.android.keyboard	Grammarly
+Dropbox	com.dropbox.android	Dropbox
+Dropbox Paper	com.dropbox.paper	Dropbox
+Box	com.box.android	Box
+Samsung Notes	com.samsung.android.app.notes	Samsung
+Honor Notes	com.hihonor.notepad	#256FFF
+Honor Messages	com.hihonor.mms	#256FFF
+Huawei Notes	com.huawei.notepad	Huawei
+Xiaomi Notes	com.miui.notes	Xiaomi
+WPS Office	cn.wps.moffice_eng	#EE4C3C
+Canva	com.canva.editor	#00C4CC
+Figma	com.figma.mirror	Figma
+Miro	com.realtimeboard	Miro
+# Dev and work
+GitHub	com.github.android	GitHub	mono
+GitLab	com.gitlab.android	GitLab
+Stack Overflow	com.stackexchange.marvin	Stack Overflow
+Zendesk	com.zendesk.android	Zendesk
+HubSpot	com.hubspot.android	HubSpot
+Salesforce	com.salesforce.chatter	#00A1E0
+Basecamp	com.basecamp.bc3	Basecamp
+Upwork	com.upwork.android.apps.main	Upwork
+Fiverr	com.fiverr.fiverr	Fiverr
+Indeed	com.indeed.android.jobsearch	Indeed
+Glassdoor	com.glassdoor.app	Glassdoor
+# Music and video
+Spotify	com.spotify.music	Spotify
+SoundCloud	com.soundcloud.android	SoundCloud
+Netflix	com.netflix.mediaclient	Netflix
+Twitch	tv.twitch.android.app	Twitch	pin
+Kick	com.kick.mobile	#53FC18
+Apple Music	com.apple.android.music	Apple Music
+Deezer	deezer.android.app	#A238FF
+Tidal	com.aspiro.tidal	Tidal	mono
+Amazon Music	com.amazon.mp3	#25D1DA
+Prime Video	com.amazon.avod.thirdpartyclient	#1F2E3E
+Disney+	com.disney.disneyplus	#113CCF
+Crunchyroll	com.crunchyroll.crunchyroid	Crunchyroll
+Plex	com.plexapp.android	Plex
+VLC	org.videolan.vlc	VLC media player
+Shazam	com.shazam.android	Shazam
+Audible	com.audible.application	Audible
+Pocket Casts	au.com.shiftyjelly.pocketcasts	Pocket Casts
+Vimeo	com.vimeo.android.videoapp	Vimeo
+# Shopping, travel, everyday
+Amazon	com.amazon.mShop.android.shopping	#FF9900
+eBay	com.ebay.mobile	eBay
+Etsy	com.etsy.android	Etsy
+AliExpress	com.alibaba.aliexpresshd	AliExpress
+Shopee	com.shopee.ph,com.shopee.sg,com.shopee.my,com.shopee.id,com.shopee.th,com.shopee.vn,com.shopee.tw,com.shopee.br	Shopee
+Temu	com.einnovation.temu	#FB7701
+Shein	com.zzkko	#000000	mono
+Airbnb	com.airbnb.android	Airbnb
+Booking.com	com.booking	Booking.com
+Uber	com.ubercab	Uber	mono
+Uber Eats	com.ubercab.eats	Uber Eats
+Lyft	me.lyft.android	Lyft
+Grab	com.grabtaxi.passenger	Grab
+DoorDash	com.dd.doordash	DoorDash
+Deliveroo	com.deliveroo.orderapp	Deliveroo
+Duolingo	com.duolingo	Duolingo
+Tinder	com.tinder	Tinder
+Bumble	com.bumble.app	#FFC629
+Hinge	co.hinge.app	#000000	mono
+Yelp	com.yelp.android	Yelp
+Tripadvisor	com.tripadvisor.tripadvisor	Tripadvisor
+Wikipedia	org.wikipedia	Wikipedia	mono
+Apple TV	com.apple.atve.androidtv.appletv	#000000	mono
+Kindle	com.amazon.kindle	#FF9900
+Revolut	com.revolut.revolut	Revolut	mono
+PayPal	com.paypal.android.p2pmobile	PayPal
+Venmo	com.venmo	Venmo
+Cash App	com.squareup.cash	Cash App
+Wise	com.transferwise.android	Wise

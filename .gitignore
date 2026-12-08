@@ -1,0 +1,16 @@
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.DS_Store
+/captures
+.cxx/
+.kotlin/
+# Model files are fetched at build time, never committed.
+/model-cache/
+*.ort
+dist/
+tools/training/data/lower_words.txt
+/.keys-out/
+__pycache__/

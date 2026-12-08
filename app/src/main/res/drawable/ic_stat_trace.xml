@@ -1,0 +1,9 @@
+<!-- Notification icon: a traced waveform ending in a pen tip (single colour, as Android requires). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M2,13 C3,13 3.5,10 4.5,10 C5.5,10 5.8,16 7,16 C8.2,16 8.4,7 9.6,7 C10.8,7 11,17 12.2,17 C13.2,17 13.4,11 14.4,11" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M14.4,11 L17.2,6.2 L20.6,8.4 L17.9,12.9 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M18.2,4.4 L19.8,1.8 L23.2,4 L21.6,6.6 Z" />
+</vector>

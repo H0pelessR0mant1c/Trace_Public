@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <receiver android:name="app.trace.DebugReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="app.trace.DEBUG_SPEAK" />
+                <action android:name="app.trace.DEBUG_MICCHECK" />
+                <action android:name="app.trace.DEBUG_DELIVER" />
+                <action android:name="app.trace.DEBUG_FIX" />
+                <action android:name="app.trace.DEBUG_CHIP" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

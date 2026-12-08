@@ -1,0 +1,27 @@
+Trace
+Copyright 2026 Hopeless Romantic
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+Built by Hopeless Romantic with Claude (Anthropic).
+
+Third-party software included in or fetched by the build, each under its own licence:
+- Moonshine Voice runtime and the bundled Moonshine Medium streaming model (MIT) — Moonshine AI / Useful Sensors
+- ONNX Runtime 1.32 (MIT) — Microsoft
+- sherpa-onnx 1.13.8 (Apache-2.0) — k2-fsa (Next-gen Kaldi)
+- llama.cpp (MIT) — the ggml authors
+- SQLCipher for Android (BSD-style, Zetetic LLC)
+- Material Color Utilities, Kotlin port com.materialkolor (Apache-2.0)
+- AndroidX, Jetpack Compose, Kotlin coroutines, Room (Apache-2.0) — Google / JetBrains
+- Apache Commons Codec (Apache-2.0)
+
+Data:
+- Brand colours in app/src/main/java/app/trace/ui/BrandTable.kt come partly from Simple Icons (CC0 1.0,
+  https://simpleicons.org). Brand names and colours belong to their owners; their use here only picks a bubble colour
+  and implies no endorsement.
+- tools/training/data/e22_test.jsonl contains transcripts from Earnings-22 (Rev.com, CC BY-SA 4.0), via the Hugging Face
+  dataset distil-whisper/earnings22. That file is shared under CC BY-SA 4.0.
+
+Models downloaded by the app at your request are not part of this repository and keep their own licences, shown in the
+app's model list: Parakeet TDT (CC BY 4.0, NVIDIA), Qwen3 (Apache-2.0), Gemma 3 (Gemma Terms of Use), and Trace
+Punctuation 0.6B (Apache-2.0; fine-tuned from Qwen3 0.6B on text that includes MediaSum, research use only, SODA,
+CC BY 4.0, and VoxPopuli, CC0).
